@@ -1,1 +1,2 @@
-This is file2
+This is file2.
+This change is made by third_branch
