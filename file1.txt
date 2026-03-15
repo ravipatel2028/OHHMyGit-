@@ -1,1 +1,2 @@
-This is file1.
+This is file1. From here- "These text are the changes made on new_branch". 
+you will not see this text in master branch.
